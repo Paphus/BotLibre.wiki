@@ -1,0 +1,33 @@
+Welcome to the BotLibre wiki!
+Free open artificial intelligence for everyone
+
+The open source project for the Bot Libre artificial intelligence engine, SDK, and website.
+
+## About
+Bot Libre is an open source platform based on an advanced artificial intelligence engine developed in Java. The Bot Libre AI engine can be used in any Java platform, such as a Java webserver, Java client, or on Android.
+
+The Bot Libre SDK supports access to Bot Libre's web API from JavaScript, Android, Java, iOS, and objective C.
+
+Some of the features of the Bot Libre platform include:
+* virtual agents
+* chat bots
+* chat automation
+* Twitter automation
+* Facebook automation
+* email automation
+* IRC bots
+* keyword, topic, response matching
+* patterns
+* AIML 2
+* ChatScript
+* Self
+* state machines
+* object oriented knowledge base
+* machine learning
+
+## See It Live
+See Bot Libre live and in actions on the following websites:
+* BotLibre.com
+* Paphus Live Chat.com
+* LiveChatLibre.com
+* ForumsLibre.com
