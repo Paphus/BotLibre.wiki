@@ -1,4 +1,4 @@
-Welcome to the BotLibre wiki!
+## Welcome to the BotLibre Wiki!
 Free open artificial intelligence for everyone
 
 The open source project for the Bot Libre artificial intelligence engine, SDK, and website.
@@ -27,7 +27,7 @@ Some of the features of the Bot Libre platform include:
 
 ## See It Live
 See Bot Libre live and in actions on the following websites:
-* BotLibre.com
-* Paphus Live Chat.com
-* LiveChatLibre.com
-* ForumsLibre.com
+* [BotLibre.com](http://www.BotLibre.com)
+* [Paphus Live Chat.com](http://www.PaphusLiveChat.com)
+* [LiveChatLibre.com](http://www.LiveChatLibre.com)
+* [ForumsLibre.com](http://www.ForumsLibre.com)
