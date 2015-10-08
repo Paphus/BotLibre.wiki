@@ -31,3 +31,6 @@ See Bot Libre live and in actions on the following websites:
 * [Paphus Live Chat.com](http://www.PaphusLiveChat.com)
 * [LiveChatLibre.com](http://www.LiveChatLibre.com)
 * [ForumsLibre.com](http://www.ForumsLibre.com)
+
+## Join
+To join our development team, or become a partner, email [dev@botlibre.org](mailto:dev@botlibre.org)
