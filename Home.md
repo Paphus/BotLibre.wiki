@@ -33,4 +33,5 @@ See Bot Libre live and in actions on the following websites:
 * [ForumsLibre.com](http://www.ForumsLibre.com)
 
 ## Join
-To join our development team, or become a partner, email [dev@botlibre.org](mailto:dev@botlibre.org)
+To join our development team email [dev@botlibre.org](mailto:dev@botlibre.org)
+To become a project partner email [partners@botlibre.org](mailto:partners@botlibre.org)
