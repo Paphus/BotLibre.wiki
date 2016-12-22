@@ -12,9 +12,12 @@ Some of the features of the Bot Libre platform include:
 * virtual agents
 * chat bots
 * chat automation
-* Twitter automation
-* Facebook automation
-* email automation
+* Twitter bots
+* Facebook bots
+* Telegram bots
+* Slack bots
+* SMS bots
+* email bots
 * IRC bots
 * keyword, topic, response matching
 * patterns
@@ -24,11 +27,12 @@ Some of the features of the Bot Libre platform include:
 * state machines
 * object oriented knowledge base
 * machine learning
+* vision
 
 ## See It Live
 See Bot Libre live and in actions on the following websites:
 * [BotLibre.com](http://www.BotLibre.com)
-* [Paphus Live Chat.com](http://www.PaphusLiveChat.com)
+* [BotLibre.biz](http://www.BotLibre.biz)
 * [LiveChatLibre.com](http://www.LiveChatLibre.com)
 * [ForumsLibre.com](http://www.ForumsLibre.com)
 
