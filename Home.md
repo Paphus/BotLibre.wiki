@@ -38,6 +38,7 @@ Apps:
 * [Bot Libre](https://play.google.com/store/apps/details?id=com.paphus.botlibre.client.android)
 * [Bot Libre Offline](https://play.google.com/store/apps/details?id=com.paphus.botlibre.offline)
 * [Bot Libre Assistant](https://play.google.com/store/apps/details?id=com.paphus.botlibre.assistant)
+* [Bot Libre iOS](https://apps.apple.com/us/app/bot-libre/id998358768)
 
 ## Join
 To join our development team email [dev@botlibre.org](mailto:dev@botlibre.org)
