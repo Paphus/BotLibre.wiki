@@ -33,8 +33,6 @@ Some of the features of the Bot Libre platform include:
 See Bot Libre live and in actions on the following websites:
 * [BotLibre.com](http://www.BotLibre.com)
 * [BotLibre.biz](http://www.BotLibre.biz)
-* [LiveChatLibre.com](http://www.LiveChatLibre.com)
-* [ForumsLibre.com](http://www.ForumsLibre.com)
 
 ## Join
 To join our development team email [dev@botlibre.org](mailto:dev@botlibre.org)
